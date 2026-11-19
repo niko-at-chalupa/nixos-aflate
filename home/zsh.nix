@@ -20,7 +20,6 @@
       zle -N up-line-or-beginning-search
       zle -N down-line-or-beginning-search
 
-      # Re-bind Up/Down arrows across standard keymaps
       for km in main viins vicmd; do
         bindkey -M $km '^[[A' up-line-or-beginning-search
         bindkey -M $km '^[OA' up-line-or-beginning-search

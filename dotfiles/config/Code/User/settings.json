@@ -265,9 +265,13 @@
     "chat.tools.terminal.autoApprove": {
         "systemctl": true
     },
+    "svelte.enable-ts-plugin": true,
+    "js/ts.inlayHints.enumMemberValues.enabled": true,
     /*
     "slint.lsp-args": [
         "--backend=winit"
     ]
     */
 }
+
+
