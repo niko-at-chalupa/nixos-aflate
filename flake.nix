@@ -14,9 +14,13 @@
       url = "github:oxcl/nix-flake-helium-browser";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+	bootvine = {
+    url = "git+https://codeberg.org/wvhulle/bootvine";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
   };
 
-  outputs = { nixpkgs, home-manager, ...}@inputs: {
+  outputs = { nixpkgs, home-manager, bootvine, ...}@inputs: {
     nixosConfigurations.aflate = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       specialArgs = { inherit inputs; };
@@ -29,6 +33,7 @@
           home-manager.extraSpecialArgs = { inherit inputs; };
           home-manager.users.niko = import ./home.nix;
         }
+		bootvine.nixosModules.default
       ];
     };
   };

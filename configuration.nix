@@ -313,4 +313,6 @@
     ncurses5             # libncurses.so.5 and libtinfo.so.5 for older Lua tools
     wayland
   ];
+
+  services.bootvine.enable = true;
 }
